@@ -36,7 +36,7 @@ Escribime "más información" por mensaje y te cuento todo.
 
 ```
 Nunca tocaste a Spider-Man así.
-Un cuadro 3D de la máscara, con cada línea de la telaraña en relieve.
+Un cuadro 3D de la máscara, con la telaraña en relieve.
 Impreso capa por capa, inspirado en una imagen original con un leve retoque. Medida: 14,1 × 25 cm.
 Escribime "más información" por mensaje y te cuento todo.
 #cuadros3d #hueforge #impresion3d #spiderman #decoracion
@@ -116,7 +116,7 @@ Escribime "más información" por mensaje y te cuento todo.
 
 ```
 ¿Quién dejó esto en tu pared?
-Un cuadro 3D de 20 cm: una calle, para mirar de cerca.
+Un cuadro 3D de 20 cm: un callejón empedrado, para mirar de cerca.
 Impreso capa por capa, inspirado en una imagen original con un leve retoque. Medida: 20 × 20 cm.
 Escribime "más información" por mensaje y te cuento todo.
 #cuadros3d #hueforge #impresion3d #arte3d #decoracion
