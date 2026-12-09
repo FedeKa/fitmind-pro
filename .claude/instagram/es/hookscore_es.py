@@ -100,7 +100,7 @@ WEAK_OPENERS = [norm(w) for w in [
 IMPERATIVES = {norm(w) for w in """
 deja para prueba mira guarda copia borra usa haz empieza toma come bebe entrena
 evita olvida escribe manda envía sigue apunta aprende cambia añade quita lee
-escucha compra nunca no dejá probá mirá guardá hacé empezá comé entrená evitá
+escucha compra nunca dejá probá mirá guardá hacé empezá comé entrená evitá
 frená cortá sacá poné tomá decí seguí escribí elegí anotá
 """.split()}
 
@@ -117,6 +117,10 @@ PRETERITE_FALSE = {"contraste", "desgaste", "triste", "existe", "insiste",
                    "consiste", "resiste", "asiste", "viste"}
 SECOND_PLURAL = {norm(w) for w in
                  "vosotros vosotras os vuestro vuestra vuestros vuestras ustedes les".split()}
+# Imperativo de voseo con pronombre pegado: "rebobinalo", "guardalo", "decime".
+ENCLITIC_RE = re.compile(r"^[a-zñ]{4,}[aei](?:lo|la|los|las|me|te|nos)$")
+ENCLITIC_FALSE = {"intervalo", "escándalo", "estímulo", "regalo", "caramelo",
+                  "pañuelo", "abuelo", "abuela", "cabello", "martillo"}
 # Voseo: presente ("tenés", "vivís") e imperativo ("probá", "hacé", "decí").
 # Se mira la palabra con tilde, antes de normalizar.
 # Solo -ás, -és, -ís y -á: "bajé" o "perdí" (yo) terminan igual que
@@ -169,6 +173,7 @@ def is_second_sing(n, raw=""):
     return (n in SECOND_SING
             or (bool(PRETERITE_2S_RE.match(n)) and n not in PRETERITE_FALSE)
             or r in VOSEO_EXPLICIT
+            or (bool(ENCLITIC_RE.match(r)) and r not in ENCLITIC_FALSE)
             or (bool(VOSEO_RE.match(r)) and r not in VOSEO_FALSE and not r.endswith("rá")))
 
 
@@ -231,6 +236,9 @@ def check_curiosity(text):
     if re.search(r"\bpor qu[eé]\b", text, re.IGNORECASE) and "por qué" not in found:
         found.append("por qué")
     question = "?" in text or text.strip().startswith("¿")
+    # Una frase que queda cortada ("viene con…") abre un hueco.
+    if re.search(r"(?:…|\.\.\.)\s*$", text):
+        found.append("frase cortada")
     score = 20.0 + 35 * len(found) + (45 if question else 0)
     parts = (["es pregunta"] if question else []) + found[:4]
     return clamp(score), (", ".join(parts) if parts else "ni pregunta ni palabra de curiosidad")
