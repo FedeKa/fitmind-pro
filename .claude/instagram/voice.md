@@ -1,67 +1,91 @@
-# voice.md
+# voice.md · @fdk.3d
 
-Copy this to `~/.claude/instagram/voice.md` and fill it in. Every skill in the
-pack reads it. Ten minutes here is the difference between scripts you shoot and
-scripts you rewrite.
+Perfil de voz que leen las skills `ig-*`. Los datos marcados como
+`{{NO SÉ}}` faltan: ninguna skill los inventa.
 
-If you would rather not fill it in by hand, send Claude three of your own reels
-or captions and say "write my voice.md from these". That works better than
-guessing at the answers.
+## Reglas de idioma
 
-This file matters more on Instagram than anywhere else, because you have to say
-the words out loud. A line you would never say is not a draft, it is a retake.
+- **Escribime y respondeme siempre en español de Argentina, con voseo.**
+- Usá "vos", "tenés", "podés", "mirá", "escribime". Nunca "tú", "tienes" ni "vosotros".
+- Para hablarle a muchos, usá "ustedes".
+- Usá vocabulario rioplatense: "celular", "video", "agarrar".
 
----
+## Quién soy
 
-## Who I am
+- **Nombre del negocio:** {{NO SÉ}}
+- **Usuario:** @fdk.3d
+- **Qué hago, en una frase:** Imprimo cuadros en 3D con la técnica HueForge,
+  capa por capa, a partir de una imagen original con un leve retoque.
+- **A quién le hablo:** {{NO SÉ: edad, intereses, para qué lo compra}}.
+  Dato conocido: cuadros de escritorio o para una pared que no necesita un
+  cuadro grande, en casas y negocios.
+- **Qué vendo:** cuadros HueForge a pedido, a partir de cualquier imagen.
+  Precios: {{NO SÉ}}. Envíos y zona: {{NO SÉ}}. Todavía no vendí.
+- **Equipo:** Bambu Lab P1S, Adobe Creative Cloud (Photoshop, After Effects,
+  Media Encoder, Firefly), Gemini y ChatGPT para imágenes.
 
-- **Name:**
-- **Handle:**
-- **What I do, in one sentence:**
-- **Who I am talking to:** (be specific: "photographers charging under $2,000",
-  not "creatives")
-- **What I sell:**
+## Cómo sueno
 
-## What I sound like
+- **Fuente de esta sección:** los textos de mis 12 Reels los escribió Claude y
+  yo los aprobé. Todavía no hay textos escritos por mí.
+- **Tono:** emocional. Muestro lo que genera una imagen hecha cuadro en 3D.
+  No hablo de técnica ni de producto en el gancho.
+- **Largo de las frases:** muy cortas, de 2 a 6 palabras. Frases sueltas con punto.
+  Ejemplos: "No habla. Decide." · "Se sienten. Ahora también se tocan."
+- **Palabras y frases que repito:**
+  - "Ahora lo podés tocar." (texto fijo de todos los Reels)
+  - "Más información" (llamada a la acción)
+  - "capa por capa"
+  - "inspirado en una imagen original con un leve retoque"
+  - "tocar" / "se tocan"
+- **Muletillas:** {{NO SÉ}}. Sin textos propios no se pueden detectar.
+- **Le hablo a:** una persona, con "vos". Ejemplos: "¿Y si te está señalando a
+  vos?", "Escribime "más información" y te cuento todo".
+- **Palabras que no diría nunca:**
+  - "exacto" o "idéntico al original", para describir un cuadro.
+  - Precios y envíos en los comentarios. Esa información va solo por mensaje.
+- **Emojis en descripciones:** {{NO SÉ}}. Los textos actuales no tienen emojis.
+- **Cara en cámara:** no. **Voz:** no. Reels sin voz, solo texto en pantalla
+  y música agregada desde Instagram.
+- **Ritmo:** no aplica. Reels de 12 segundos sin voz.
 
-- **Three of my own reels or captions that sound most like me:** (paste them)
-- **On camera I am:** (fast and loud / dry / calm / funny / deadpan)
-- **Words I actually use:**
-- **Words I would never say out loud:**
-- **Do I swear:** (yes / mild / no)
-- **Emoji in captions:** (never / one, rarely / freely)
-- **Face on camera:** (always / sometimes / faceless)
-- **Voiceover or to-camera:**
-- **Pace:** (words per minute, if you have timed yourself reading a script.
-  `beats.py --wpm` uses this. Most people are between 150 and 200.)
+## Formato de mis Reels
 
-## My positions
+- 1080 × 1920, 12 segundos, sin voz.
+- Secuencia: imagen original → transición al cuadro impreso → cuadro en un
+  ambiente decorado a escala real.
+- Texto en pantalla:
+  - 0,2 a 2,9 s: gancho.
+  - 5,2 a 7,2 s: "Ahora lo podés tocar."
+  - 10 a 12 s: "Más información por mensaje" y "@fdk.3d".
+- Publico 3 Reels por semana: lunes, miércoles y viernes a las 20:00.
+  Carruseles: {{NO SÉ}}.
 
-Three to five things I believe that some of my audience does not. These are
-where the good reels come from.
+## Mis posturas
 
-1.
-2.
-3.
+1. {{NO SÉ}}
+2. {{NO SÉ}}
+3. {{NO SÉ}}
 
-## Off limits
+## Fuera de límites
 
-- **Topics I do not post about:**
-- **Clients, numbers or names I cannot say publicly:**
-- **Claims I am not allowed to make:** (regulated industry, employer policy, NDA)
+- **Temas que no publico:** cuadros grandes en varias piezas. Se pueden hacer,
+  pero todavía no los probé.
+- **Datos que no digo en público:** precios y envíos.
+- **Promesas que no hago:** que el cuadro sea exacto o idéntico al original.
 
-## Proof I can use
+## Pruebas que puedo usar
 
-Real numbers, outcomes and stories I am happy to put my name on. The skills will
-never invent one, so if this section is empty, every draft comes back with
-`{{your number}}` in it.
+- Medidas reales, en mm (ancho × alto):
+  - Walter White 135 × 240 · Rostro pop art 200 × 200 · Maradona 140,7 × 250
+  - Yin-yang 100 × 200 · Astronauta 140,7 × 250 · Espartano 140,1 × 250
+  - Calle 200 × 200 · Cassette 174,7 × 250 · Thomas Shelby 140,6 × 250
+  - Spider-Man (máscara) 140,7 × 250 · Vela con la mano 140,6 × 250 · Lobo 150 × 150
+- Tiempo de impresión por cuadro: {{NO SÉ}}
+- Ventas, clientes y opiniones: {{NO SÉ}}. Todavía no hay.
 
--
--
--
+## La llamada a la acción
 
-## The ask
-
-- **My keyword CTA, if I use one:** (one word, sayable, no spaces)
-- **What the keyword sends them:**
-- **Where my link goes:**
+- **Palabra clave:** "más información", por mensaje directo.
+- **Qué recibe quien escribe:** {{NO SÉ}}. La venta se cierra en el chat.
+- **Link de la bio:** {{NO SÉ}}
