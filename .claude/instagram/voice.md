@@ -21,6 +21,8 @@ Perfil de voz que leen las skills `ig-*`. Los datos marcados como
   cuadro grande, en casas y negocios.
 - **Qué vendo:** cuadros HueForge a pedido, a partir de cualquier imagen.
   Precios: {{NO SÉ}}. Envíos y zona: {{NO SÉ}}. Todavía no vendí.
+- **Solo vendo cuadros HueForge.** Ya no vendo otras piezas impresas en 3D
+  (escudos, piezas de jardín, planos). No las menciones ni las ofrezcas.
 - **Equipo:** Bambu Lab P1S, Adobe Creative Cloud (Photoshop, After Effects,
   Media Encoder, Firefly), Gemini y ChatGPT para imágenes.
 
