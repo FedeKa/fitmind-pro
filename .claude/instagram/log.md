@@ -34,3 +34,10 @@ Mensajes "más información": 0 (al 11/12).
 | Shelby | 10/12 22:28 | 54 | 30 | 2 | 0 | 0 | 4,0 s |
 
 Conexión: API Graph de Meta con token de usuario (app fdk3d-claude). Vence a los ~60 días: renovar antes del 05/02/2027.
+
+## Revisión diaria · 11/12/2026 10:13 (Argentina)
+
+| Reel | Horas desde publicado | Vistas | Alcance | Me gusta | Compartidos | Guardados | Tiempo promedio | Comentarios |
+|---|---|---|---|---|---|---|---|---|
+| Maradona | ~36 h | 278 | 205 | 13 | 1 | 0 | 4,1 s | 0 |
+| Shelby | ~12 h | 113 | 77 | 5 | 0 | 0 | 4,2 s | 0 |
