@@ -24,4 +24,4 @@ Gancho: "Nunca viste a Diego así." · 12 s · sin voz · audio "La mano de Dios
 Retención: cae a la mitad cerca del segundo 1 y a menos de un cuarto antes del segundo 3. Después queda casi plana hasta el final.
 Me gusta por momento: picos en el segundo 0 y en el primer plano del relieve (segundos 5 a 7).
 Perfil al medir: nombre y bio sin cambiar ("IMPRESIONES 3D.S" / "DISEÑO E IMPRESIONES EN 3D").
-Mensajes "más información": sin dato.
+Mensajes "más información": 0 (al 11/12).
