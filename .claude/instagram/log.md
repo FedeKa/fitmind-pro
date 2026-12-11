@@ -25,3 +25,12 @@ Retención: cae a la mitad cerca del segundo 1 y a menos de un cuarto antes del 
 Me gusta por momento: picos en el segundo 0 y en el primer plano del relieve (segundos 5 a 7).
 Perfil al medir: nombre y bio sin cambiar ("IMPRESIONES 3D.S" / "DISEÑO E IMPRESIONES EN 3D").
 Mensajes "más información": 0 (al 11/12).
+
+## Datos por API (Instagram, sin Facebook) · leídos el 11/12/2026
+
+| Reel | Publicado (hora Argentina) | Vistas | Alcance | Me gusta | Compartidos | Guardados | Tiempo promedio |
+|---|---|---|---|---|---|---|---|
+| Maradona | 09/12 22:31 | 273 | 201 | 13 | 1 | 0 | 4,1 s |
+| Shelby | 10/12 22:28 | 54 | 30 | 2 | 0 | 0 | 4,0 s |
+
+Conexión: API Graph de Meta con token de usuario (app fdk3d-claude). Vence a los ~60 días: renovar antes del 05/02/2027.
