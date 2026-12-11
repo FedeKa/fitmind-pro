@@ -88,6 +88,11 @@ Perfil de voz que leen las skills `ig-*`. Los datos marcados como
 - Tiempo de impresión por cuadro: {{NO SÉ}}
 - Ventas, clientes y opiniones: {{NO SÉ}}. Todavía no hay.
 
+## Presupuesto
+
+- **Sin anuncios pagos por ahora.** Todo es orgánico hasta que un plan
+  maestro, basado en datos reales, diga que está listo para invertir.
+
 ## La llamada a la acción
 
 - **Palabra clave:** "más información", por mensaje directo.
