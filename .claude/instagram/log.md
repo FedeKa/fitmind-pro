@@ -41,3 +41,11 @@ Conexión: API Graph de Meta con token de usuario (app fdk3d-claude). Vence a lo
 |---|---|---|---|---|---|---|---|---|
 | Maradona | ~36 h | 278 | 205 | 13 | 1 | 0 | 4,1 s | 0 |
 | Shelby | ~12 h | 113 | 77 | 5 | 0 | 0 | 4,2 s | 0 |
+
+## Comparación a ~24 h · 11/12/2026 22:35 (Argentina)
+
+| Reel | Vistas | Alcance | Me gusta | Compartidos | Guardados | Comentarios | Tiempo promedio |
+|---|---|---|---|---|---|---|---|
+| Maradona (a ~18 h, captura) | 270 | — | 13 | 1 | 0 | 0 | 4 s |
+| Maradona (hoy, ~48 h) | 278 | 205 | 13 | 1 | 0 | 0 | 4,1 s |
+| Shelby (a ~24 h) | 148 | 101 | 6 | 0 | 0 | 0 | 4,6 s |
